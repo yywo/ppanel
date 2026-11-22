@@ -2,24 +2,24 @@
   "schema": 1,
   "arch": "amd64",
   "backend": {
-    "tag": "v1.21.7",
-    "url": "https://github.com/perfect-panel/backend/releases/download/v1.21.7/ppanel-server-linux-amd64.tar.gz",
-    "sha256": "0b7d86e8be95b0b1542fbdac587e24d7648f58e3ca6844e5ac81a2bbddd5a757"
+    "tag": "v2.0.0",
+    "url": "https://github.com/perfect-panel/backend/releases/download/v2.0.0/ppanel-server-linux-amd64.tar.gz",
+    "sha256": "f436c0f86293bd5b9078e0de5ee6df305ba0db7716bc51d93771e2f99d2edecf"
   },
   "frontend": {
-    "tag": "v1.23.0",
-    "commit": "108d192634e56a3936530bff0fdd10164dd5bf1c",
-    "url": "https://codeload.github.com/perfect-panel/frontend/tar.gz/108d192634e56a3936530bff0fdd10164dd5bf1c",
-    "sha256": "8b3ad5bd3d825d15cebb08445c3e65479a5b864547f177a45d4f58b81b31b1cf"
+    "tag": "v1.24.0",
+    "commit": "3ea2ee7673a44edea1259c3d3d10bb1d1cf7a0cb",
+    "url": "https://codeload.github.com/perfect-panel/frontend/tar.gz/3ea2ee7673a44edea1259c3d3d10bb1d1cf7a0cb",
+    "sha256": "e288c009c03e141e48aa609541875138e9c92b54403e130a19be50f6da90b22c"
   },
   "reference_frontend_assets": {
     "admin": {
-      "url": "https://github.com/perfect-panel/frontend/releases/download/v1.23.0/ppanel-admin-web.tar.gz",
-      "sha256": "8fbd5365731a934d43daa6a51d6fc9f14a28abd493fc860676241060f1690d24"
+      "url": "https://github.com/perfect-panel/frontend/releases/download/v1.24.0/ppanel-admin-web.tar.gz",
+      "sha256": "33ad0b7bca3833c249fd034fb0838240861dab3f68a2c833512fcb0574b8d9db"
     },
     "user": {
-      "url": "https://github.com/perfect-panel/frontend/releases/download/v1.23.0/ppanel-user-web.tar.gz",
-      "sha256": "c28d0a05b5644390ee9d53d455d1fc03cb94f726f5d8a93fcd47c3f4f2cc766f"
+      "url": "https://github.com/perfect-panel/frontend/releases/download/v1.24.0/ppanel-user-web.tar.gz",
+      "sha256": "c745f984132f438674b96ffe7b27699cb5a115fb0b80e4310f17d12d7daf0c7c"
     }
   }
 }
